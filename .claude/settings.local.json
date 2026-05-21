@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo check:*)",
+      "Bash(rm -f .git/index.lock)",
+      "Bash(git add:*)"
+    ]
+  }
+}
